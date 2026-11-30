@@ -1,14 +1,32 @@
 {
-  "repos": 12,
-  "stars": 117,
+  "repos": 14,
+  "stars": 118,
   "forks": 9,
-  "followers": 12,
+  "followers": 11,
   "following": 4,
   "gists": 0,
-  "totalCommits": 341,
+  "totalCommits": 374,
   "pullRequests": 7,
   "issues": 5,
   "repoStars": {
+    "rud1x/lumacard": {
+      "name": "lumacard",
+      "fullName": "rud1x/lumacard",
+      "description": null,
+      "url": "https://github.com/rud1x/lumacard",
+      "homepage": "https://lumacard.vercel.app",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 1,
+      "issues": 0,
+      "language": "JavaScript",
+      "topics": [],
+      "archived": false,
+      "fork": false,
+      "createdAt": "2026-08-13T09:12:55Z",
+      "updatedAt": "2026-11-30T13:22:24Z",
+      "pushedAt": "2026-08-13T14:47:17Z"
+    },
     "rud1x/NeoShell": {
       "name": "NeoShell",
       "fullName": "rud1x/NeoShell",
@@ -39,8 +57,26 @@
       "archived": false,
       "fork": false,
       "createdAt": "2026-05-02T16:40:45Z",
-      "updatedAt": "2026-11-18T09:48:57Z",
+      "updatedAt": "2026-11-30T13:14:40Z",
       "pushedAt": "2026-10-24T06:50:58Z"
+    },
+    "rud1x/docs-uhunt": {
+      "name": "docs-uhunt",
+      "fullName": "rud1x/docs-uhunt",
+      "description": null,
+      "url": "https://github.com/rud1x/docs-uhunt",
+      "homepage": null,
+      "stars": 1,
+      "forks": 0,
+      "watchers": 1,
+      "issues": 0,
+      "language": "HTML",
+      "topics": [],
+      "archived": false,
+      "fork": false,
+      "createdAt": "2026-11-30T12:41:29Z",
+      "updatedAt": "2026-11-30T13:06:22Z",
+      "pushedAt": "2026-11-30T13:24:08Z"
     },
     "rud1x/GitWid": {
       "name": "GitWid",
@@ -48,9 +84,9 @@
       "description": "Удобные виджеты на рабочий стол для просмотра вашей статистики на GitHub",
       "url": "https://github.com/rud1x/GitWid",
       "homepage": "",
-      "stars": 6,
+      "stars": 5,
       "forks": 2,
-      "watchers": 6,
+      "watchers": 5,
       "issues": 0,
       "language": "PowerShell",
       "topics": [
@@ -65,7 +101,7 @@
       "archived": false,
       "fork": false,
       "createdAt": "2026-05-14T18:03:22Z",
-      "updatedAt": "2026-11-15T16:14:56Z",
+      "updatedAt": "2026-11-30T12:55:45Z",
       "pushedAt": "2026-05-15T10:46:11Z"
     },
     "rud1x/Istel": {
@@ -140,7 +176,7 @@
       "fork": false,
       "createdAt": "2026-05-06T13:00:28Z",
       "updatedAt": "2026-11-12T09:05:58Z",
-      "pushedAt": "2026-11-30T04:55:47Z"
+      "pushedAt": "2026-11-30T10:55:27Z"
     },
     "rud1x/rud1x.ru": {
       "name": "rud1x.ru",
@@ -434,5 +470,5 @@
       "draft": false
     }
   ],
-  "updatedAt": "2026-11-30T10:55:26+00:00"
+  "updatedAt": "2026-11-30T23:53:03+00:00"
 }
