@@ -1,32 +1,14 @@
 {
-  "repos": 14,
-  "stars": 118,
+  "repos": 13,
+  "stars": 117,
   "forks": 9,
   "followers": 11,
   "following": 4,
   "gists": 0,
-  "totalCommits": 374,
+  "totalCommits": 344,
   "pullRequests": 7,
   "issues": 5,
   "repoStars": {
-    "rud1x/lumacard": {
-      "name": "lumacard",
-      "fullName": "rud1x/lumacard",
-      "description": null,
-      "url": "https://github.com/rud1x/lumacard",
-      "homepage": "https://lumacard.vercel.app",
-      "stars": 1,
-      "forks": 0,
-      "watchers": 1,
-      "issues": 0,
-      "language": "JavaScript",
-      "topics": [],
-      "archived": false,
-      "fork": false,
-      "createdAt": "2026-08-13T09:12:55Z",
-      "updatedAt": "2026-11-30T13:22:24Z",
-      "pushedAt": "2026-08-13T14:47:17Z"
-    },
     "rud1x/NeoShell": {
       "name": "NeoShell",
       "fullName": "rud1x/NeoShell",
@@ -36,7 +18,7 @@
       "stars": 59,
       "forks": 4,
       "watchers": 59,
-      "issues": 0,
+      "issues": 1,
       "language": "CSS",
       "topics": [
         "desktop-app",
@@ -176,7 +158,7 @@
       "fork": false,
       "createdAt": "2026-05-06T13:00:28Z",
       "updatedAt": "2026-11-12T09:05:58Z",
-      "pushedAt": "2026-12-01T00:33:42Z"
+      "pushedAt": "2026-12-02T09:40:19Z"
     },
     "rud1x/rud1x.ru": {
       "name": "rud1x.ru",
@@ -470,5 +452,5 @@
       "draft": false
     }
   ],
-  "updatedAt": "2026-12-01T13:45:22+00:00"
+  "updatedAt": "2026-12-02T12:10:40+00:00"
 }
