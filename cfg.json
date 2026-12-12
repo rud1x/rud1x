@@ -1,14 +1,42 @@
 {
   "repos": 13,
-  "stars": 117,
+  "stars": 118,
   "forks": 9,
   "followers": 11,
   "following": 4,
   "gists": 0,
-  "totalCommits": 349,
+  "totalCommits": 348,
   "pullRequests": 7,
   "issues": 5,
   "repoStars": {
+    "rud1x/HuroBot_tg": {
+      "name": "HuroBot_tg",
+      "fullName": "rud1x/HuroBot_tg",
+      "description": "HURObot — многофункциональный Telegram-userbot для автоматизации, OSINT и управления.",
+      "url": "https://github.com/rud1x/HuroBot_tg",
+      "homepage": "https://t.me/hurodev",
+      "stars": 18,
+      "forks": 1,
+      "watchers": 18,
+      "issues": 1,
+      "language": "Python",
+      "topics": [
+        "osint",
+        "python",
+        "spamming-tool",
+        "telegrambot",
+        "telethon",
+        "telethon-userbot",
+        "userbot-for-telegram",
+        "userbot-telegram",
+        "whois"
+      ],
+      "archived": false,
+      "fork": false,
+      "createdAt": "2025-05-16T17:29:53Z",
+      "updatedAt": "2026-12-12T11:15:43Z",
+      "pushedAt": "2026-10-15T08:20:19Z"
+    },
     "rud1x/NeoShell": {
       "name": "NeoShell",
       "fullName": "rud1x/NeoShell",
@@ -114,34 +142,6 @@
       "updatedAt": "2026-11-13T06:01:29Z",
       "pushedAt": "2026-11-06T12:34:27Z"
     },
-    "rud1x/HuroBot_tg": {
-      "name": "HuroBot_tg",
-      "fullName": "rud1x/HuroBot_tg",
-      "description": "HURObot — многофункциональный Telegram-userbot для автоматизации, OSINT и управления.",
-      "url": "https://github.com/rud1x/HuroBot_tg",
-      "homepage": "https://t.me/hurodev",
-      "stars": 17,
-      "forks": 1,
-      "watchers": 17,
-      "issues": 1,
-      "language": "Python",
-      "topics": [
-        "osint",
-        "python",
-        "spamming-tool",
-        "telegrambot",
-        "telethon",
-        "telethon-userbot",
-        "userbot-for-telegram",
-        "userbot-telegram",
-        "whois"
-      ],
-      "archived": false,
-      "fork": false,
-      "createdAt": "2025-05-16T17:29:53Z",
-      "updatedAt": "2026-11-13T02:53:46Z",
-      "pushedAt": "2026-10-15T08:20:19Z"
-    },
     "rud1x/rud1x": {
       "name": "rud1x",
       "fullName": "rud1x/rud1x",
@@ -158,7 +158,7 @@
       "fork": false,
       "createdAt": "2026-05-06T13:00:28Z",
       "updatedAt": "2026-11-12T09:05:58Z",
-      "pushedAt": "2026-12-12T04:42:24Z"
+      "pushedAt": "2026-12-12T04:57:53Z"
     },
     "rud1x/rud1x.ru": {
       "name": "rud1x.ru",
@@ -452,5 +452,5 @@
       "draft": false
     }
   ],
-  "updatedAt": "2026-12-12T04:57:53+00:00"
+  "updatedAt": "2026-12-12T20:27:39+00:00"
 }
