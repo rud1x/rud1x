@@ -1,7 +1,7 @@
 {
   "repos": 13,
   "stars": 119,
-  "forks": 8,
+  "forks": 9,
   "followers": 11,
   "following": 4,
   "gists": 0,
@@ -16,7 +16,7 @@
       "url": "https://github.com/rud1x/HuroBot_tg",
       "homepage": "https://t.me/hurodev",
       "stars": 19,
-      "forks": 1,
+      "forks": 2,
       "watchers": 19,
       "issues": 1,
       "language": "Python",
@@ -176,7 +176,7 @@
       "fork": false,
       "createdAt": "2026-05-06T13:00:28Z",
       "updatedAt": "2026-11-12T09:05:58Z",
-      "pushedAt": "2027-01-01T04:28:31Z"
+      "pushedAt": "2027-01-01T09:10:13Z"
     },
     "rud1x/rud1x.ru": {
       "name": "rud1x.ru",
@@ -452,5 +452,5 @@
       "draft": false
     }
   ],
-  "updatedAt": "2027-01-01T09:10:12+00:00"
+  "updatedAt": "2027-01-01T17:53:03+00:00"
 }
